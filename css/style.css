@@ -1,0 +1,18 @@
+.brain{
+    height: 85vh;
+    /* background-image: url(../img/d.jpg); */
+    /* background-repeat: no-repeat;
+    background-size: cover; */
+    background-color: black;
+}
+
+
+.brain p{
+    color: brown;
+    font-weight: bold;
+}
+
+.brain h1{
+    font-weight: bold;
+    font-size: 3vh;
+}
